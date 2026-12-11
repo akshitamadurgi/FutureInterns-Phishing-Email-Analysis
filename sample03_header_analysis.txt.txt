@@ -1,0 +1,33 @@
+Sample 3: Legitimate Test Email – Header Analysis
+
+Source:
+Self-created Gmail test email sent to the same account for educational phishing-awareness purposes.
+
+Subject:
+Project Test Email – Legitimate Sample
+
+Sender:
+The user's own Gmail account.
+
+Recipient:
+The same Gmail account.
+
+Authentication:
+SPF: Not visible in the provided original message source.
+DKIM: Not visible in the provided original message source.
+DMARC: Not visible in the provided original message source.
+
+Email Content:
+The email contains a plain educational message.
+No links or attachments were included.
+
+Observations:
+- Sender and recipient are the same account.
+- Email was intentionally created for this project.
+- No suspicious links or attachment payloads were included.
+- Authentication results could not be confirmed from the displayed source.
+- This is a controlled test sample, not an externally sourced legitimate email.
+
+Conclusion:
+The email is classified as Safe within this controlled test context.
+This classification must not be generalized to unknown emails.

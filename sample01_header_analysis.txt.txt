@@ -1,0 +1,29 @@
+Sample ID: SAMPLE-01
+Sample Name: Fake Fax Notification
+Source: https://github.com/autinerd/phishing-mail-examples
+File: new-fax-message/example1/message.eml
+
+Actual Header Values:
+From: attack@attacker.example.com
+To: Undisclosed recipients
+Return-Path: attack@attacker.example.com
+Subject: Monday, March 7 2022
+Date: Mon, 7 Mar 2022 17:43:57 +0000
+Message-ID: <CPWP152MB@PROD.OUTLOOK.COM>
+Content-Type: multipart/alternative
+MIME-Version: 1.0
+
+Header Analysis:
+- From and Return-Path use the same address.
+- The recipient list is undisclosed.
+- No Received, Authentication-Results, SPF, DKIM, or DMARC
+  results are included in the supplied sample.
+- Sender authentication cannot be confirmed from these headers.
+- Message-ID alone does not establish legitimacy.
+- No actual PDF attachment is included in the pasted message.
+- The message body contains a link to attacker.example.com.
+
+Limitations:
+This is an educational sample using example domains.
+No live links were opened.
+No sender authentication checks were performed.

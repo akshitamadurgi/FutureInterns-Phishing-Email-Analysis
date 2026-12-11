@@ -1,0 +1,39 @@
+Sample ID: SAMPLE-02
+Sample Name: Fake Voicemail Notification
+
+Header Analysis:
+
+From:
+noreply@target.example.com
+
+Return-Path:
+noreply@target.example.com
+
+SPF:
+Fail
+
+DKIM:
+None
+
+DMARC:
+Fail
+
+Sender IP:
+192.0.2.1
+
+Subject:
+Voice Message - Access for Clients.Pass-Key-Exception
+
+Observations:
+1. SPF authentication failed according to the supplied Authentication-Results.
+2. DKIM signature was not present.
+3. DMARC failed.
+4. From and Return-Path addresses match.
+5. The message uses a voicemail notification lure.
+6. The message encourages downloading an attachment to listen.
+7. The supplied content does not show an actual attachment part.
+
+Limitations:
+The domain and IP are documentation placeholders.
+This is a sanitized educational sample.
+No live sender verification was performed.
