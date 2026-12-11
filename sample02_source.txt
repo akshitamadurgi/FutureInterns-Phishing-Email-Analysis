@@ -1,0 +1,23 @@
+Sample ID: SAMPLE-02
+Sample Name: Fake Voicemail Notification
+
+Source Repository:
+https://github.com/autinerd/phishing-mail-examples
+
+Source Folder:
+voice-message/example1
+
+Source Type:
+Public educational phishing email sample
+
+Access Date:
+10 December 2026
+
+Safety:
+No links were opened.
+No attachments were executed.
+Email content was inspected as text.
+
+Important:
+The sample uses example.com and documentation IP addresses.
+It is sanitized and does not establish a real active phishing campaign.

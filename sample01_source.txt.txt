@@ -1,0 +1,10 @@
+Sample ID: SAMPLE-01
+Name: Fake Fax Notification
+Repository: https://github.com/autinerd/phishing-mail-examples
+Sample Path: new-fax-message/example1/message.eml
+Purpose: Educational phishing email analysis
+Access Date: 09 December 2026
+
+Safety:
+No embedded links were opened.
+No attachments were executed.
