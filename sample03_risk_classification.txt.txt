@@ -1,0 +1,20 @@
+Sample 3: Legitimate Test Email – Risk Classification
+
+Classification: SAFE (Controlled Test)
+
+Confidence: High regarding the known origin and intended content.
+
+Risk Level: Low in the observed context.
+
+Reasoning:
+- The email was intentionally composed for this project.
+- It was sent from the author's Gmail account to the same account.
+- No links or attachments were included.
+- No credential requests or urgent actions were present.
+- No phishing indicators were observed in the message content.
+
+Limitations:
+SPF, DKIM, and DMARC results were not visible in the provided original message source. This classification is based on the known controlled origin and content, not verified authentication results.
+
+Note:
+A legitimate-looking message or authentication pass alone does not guarantee safety.s

@@ -1,0 +1,21 @@
+Sample ID: SAMPLE-01
+Sample Name: Fake Fax Notification
+
+Phishing Indicators:
+1. Unexpected fax notification may encourage users to interact.
+2. "Print & Preview Here" is a clickable call-to-action.
+3. The hyperlink points to attacker.example.com.
+4. SharePoint and MetroFax branding may create familiarity.
+5. The message claims a PDF attachment, but no PDF attachment part appears in the provided email.
+6. The footer contains NHSmail references that appear inconsistent with the main branding.
+
+Important Limitations:
+- This is an educational sample.
+- attacker.example.com is a reserved example domain.
+- No live link was opened.
+- No sender authentication or live reputation checks were performed.
+- The sender and Return-Path addresses match.
+
+Conclusion:
+The message displays phishing-like characteristics and is suitable
+for phishing awareness analysis.

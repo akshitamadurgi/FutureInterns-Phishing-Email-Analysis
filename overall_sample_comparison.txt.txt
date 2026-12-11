@@ -1,0 +1,47 @@
+PHISHING EMAIL SAMPLE COMPARISON
+
+Sample 1: Fake Fax Notification
+Classification: PHISHING
+Confidence: Medium
+Indicators:
+- Unexpected fax notification.
+- Call to action to view/print a fax.
+- Link to a documentation-placeholder domain.
+- Branding inconsistencies.
+- Claimed PDF attachment not present in the supplied MIME content.
+Limitations:
+- Educational sanitized sample.
+- No live URL or sender verification performed.
+
+Sample 2: Fake Voicemail Notification
+Classification: PHISHING
+Confidence: High regarding observed indicators.
+Indicators:
+- SPF failure shown in supplied sample.
+- DKIM absent.
+- DMARC failure shown in supplied sample.
+- Unexpected voicemail download instruction.
+- Obfuscated text characters.
+Limitations:
+- Sanitized educational sample.
+- Documentation-placeholder sender and IP.
+- No actual attachment part visible in supplied content.
+- No live verification performed.
+
+Sample 3: Controlled Gmail Test
+Classification: SAFE IN CONTROLLED CONTEXT
+Confidence: High regarding known origin and content.
+Indicators:
+- Self-created educational message.
+- Sender and recipient are the same account.
+- No links or attachments.
+- No suspicious requests.
+Limitations:
+- Authentication results were not visible in inspected source.
+- This is not an externally sourced legitimate email.
+
+Overall Conclusion:
+The samples demonstrate how unexpected notifications, deceptive
+calls to action, authentication failures and unusual message content
+can help identify phishing. Multiple indicators should be considered
+together. Authentication results alone do not guarantee safety.

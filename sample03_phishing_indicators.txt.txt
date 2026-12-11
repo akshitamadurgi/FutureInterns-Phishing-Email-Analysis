@@ -1,0 +1,16 @@
+Sample 3: Legitimate Test Email – Indicator Analysis
+
+Positive Observations:
+- The email was intentionally created by the project author.
+- Sender and recipient are the same Gmail account.
+- The message content matches the stated educational purpose.
+- No links or attachments are present.
+- No urgent requests, credential requests, or suspicious instructions are included.
+
+Limitations:
+- SPF, DKIM, and DMARC results were not visible in the provided original source.
+- This is a controlled test email and not a public third-party legitimate email.
+- Authentication status cannot be assumed.
+
+Conclusion:
+No phishing indicators were observed in this controlled test message.

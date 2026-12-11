@@ -1,0 +1,21 @@
+Sample ID: SAMPLE-01
+Sample Name: Fake Fax Notification
+
+Classification: Phishing (Educational Sample)
+Confidence: Medium
+
+Potential Risk: High
+Reason:
+The message uses a fax notification lure and directs recipients
+to a suspicious-looking call-to-action link. In a real scenario,
+this could expose users to credential theft or malicious content.
+
+Limitations:
+- The sample uses a reserved example domain.
+- No live domain reputation or authentication checks were performed.
+- No actual PDF attachment was present in the supplied email.
+- This is an educational classification, not confirmation of a live attack.
+
+Conclusion:
+The sample is classified as Phishing for awareness and training
+purposes. Its real-world threat level has not been independently verified.

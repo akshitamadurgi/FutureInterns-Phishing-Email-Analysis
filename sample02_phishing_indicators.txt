@@ -1,0 +1,23 @@
+Sample ID: SAMPLE-02
+Sample Name: Fake Voicemail Notification
+
+Phishing Indicators:
+
+1. Unexpected voicemail notification may attract recipient attention.
+2. The message asks the recipient to download an attachment to listen.
+3. SPF authentication failed.
+4. DKIM signature is absent.
+5. DMARC authentication failed.
+6. Subject contains unusual wording related to access and pass-key exceptions.
+7. Unicode characters are inserted into words, potentially to evade simple text filters.
+8. The message uses voicemail-service branding and caller details to appear familiar.
+
+Limitations:
+- The domain and IP are reserved documentation placeholders.
+- No live reputation checks were performed.
+- No actual attachment was inspected or executed.
+- Authentication results are part of the supplied sample.
+
+Conclusion:
+The message has multiple phishing indicators and is classified
+as a phishing-style educational sample. 

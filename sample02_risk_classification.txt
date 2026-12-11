@@ -1,0 +1,21 @@
+Sample ID: SAMPLE-02
+Sample Name: Fake Voicemail Notification
+
+Classification: Phishing (Educational Sample)
+Confidence: High for phishing indicators
+
+Potential Risk: High
+
+Reason:
+The message combines a voicemail lure with failed SPF and DMARC
+authentication, absent DKIM, and a download request.
+
+Limitations:
+- Domain and IP are documentation placeholders.
+- Authentication results are supplied within the sample.
+- No real-world sender or domain reputation was verified.
+- No attachment was available for inspection.
+
+Conclusion:
+This sample is classified as phishing for awareness and training.
+The classification does not establish a real active attack.

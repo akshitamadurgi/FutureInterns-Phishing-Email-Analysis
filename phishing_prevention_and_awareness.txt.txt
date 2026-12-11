@@ -1,0 +1,35 @@
+PHISHING PREVENTION AND AWARENESS
+
+How to Identify Phishing:
+- Check the sender's full email address and domain.
+- Be cautious of unexpected messages and urgent requests.
+- Inspect links before opening them.
+- Watch for unexpected attachments.
+- Look for requests to provide passwords or sensitive information.
+- Check for inconsistent branding and unusual language.
+- Consider SPF, DKIM and DMARC results as supporting evidence.
+- Verify unusual requests through a separate trusted channel.
+
+Employee DO'S:
+- Report suspicious emails using the organization's reporting process.
+- Verify unexpected requests with the sender through a trusted channel.
+- Inspect sender details and URLs carefully.
+- Keep operating systems, browsers and security software updated.
+- Follow organizational security policies.
+- Contact IT/security when uncertain.
+
+Employee DON'TS:
+- Do not click unexpected links.
+- Do not open suspicious attachments.
+- Do not provide passwords or OTPs through email links.
+- Do not trust display names alone.
+- Do not ignore authentication failures.
+- Do not forward suspicious messages casually.
+- Do not assume an email is safe merely because authentication passes.
+
+If You Clicked:
+- Stop interacting with the page.
+- Do not enter further information.
+- Report the incident promptly to IT/security.
+- Change exposed credentials through the official website.
+- Follow organizational incident-response instructions.
